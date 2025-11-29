@@ -1,0 +1,26 @@
+.card {
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: space-evenly;
+    margin: 40px;
+    border: 0x solid black;
+    border-bottom: 15px solid #03045e;
+    border-radius: 20px;
+    padding: 30px;
+    background: #415a77;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}   
+
+.info {
+    font-size: 24px;
+}
+input{
+    width: 300px;   
+}
+
+.what{
+    font-size: 50px;
+    color: gray
+}
